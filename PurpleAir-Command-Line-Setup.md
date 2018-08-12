@@ -12,5 +12,5 @@
 PurpleAir returns the real-time reading from the station via the API.  The detail screen on their site is also showing real-time. Because the real-time AQI is based on readings seconds apart, you may get a slightly different AQI number even if you simultaneously run this program and update the PurpleAir.com/map page on their site.  AirNow, the official EPA website shows different AQI numbers because they publish a 24 hour average.  This program uses the EPA's algorithm to convert PM 2.5 to AQI, but the real-time data from PurpleAir.
 
 ## Update Frequency
-This program does not automatically get the AQI on a schedule.  You'll need to either use Windows' Schedule Tasks, or have a home automation program run it periodically. I couldn't find any documentation indicating a limit on how often PurpleAir will allow you to call the API per day, but to prevent getting blocked, I recommend not running it more than once every 15 minutes.
+This program does not automatically get the AQI on a schedule.  You'll need to either use Windows' Task Scheduler or have a home automation program run it periodically. I couldn't find any documentation indicating a limit on how often PurpleAir will allow you to call the API per day, but to prevent getting blocked, I recommend not running it more than once every 15 minutes.
 
