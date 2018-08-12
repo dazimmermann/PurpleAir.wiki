@@ -2,5 +2,7 @@ Purple Air is a network of sensors that are owned and operated by private citize
 
 I've found the real-time readings to be different than AirNow, the official EPA site, but AirNow appears to use 24 hour averages.  AirNow also provides AQI over much larger areas, and I've found local PurpleAir stations (within about 5 miles of my home) better reflect what is happening not only geographically but at a given moment in time.
 
-Setup instructions can be found at https://github.com/dazimmermann/PurpleAir/wiki/PurpleAir-Command-Line-Setup
+Setup instructions can be found at 
+
+https://github.com/dazimmermann/PurpleAir/wiki/PurpleAir-Command-Line-Setup
 
